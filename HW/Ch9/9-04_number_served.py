@@ -1,0 +1,33 @@
+class Restaurant:
+    def __init__(self, restaurant_name, cuisine_type):
+        self.restaurant_name = restaurant_name
+        self.cuisine_type = cuisine_type
+        self.number_served = 0
+
+    def describe_restaurant(self):
+        print(f'Restaurant Name: {self.restaurant_name}')
+        print(f'Type of Cuisine: {self.cuisine_type}')
+
+    def open_restaurant(self):
+        print(f'{self.restaurant_name} is open!')
+
+    def set_number_served(self, customers):
+        self.number_served = customers
+        print(f"{self.number_served} of the customers have been served!")
+
+    def increment_number_served(self, counts):
+        self.number_served += counts
+
+restaurant = Restaurant('Golden Tiger', 'Sichuan')
+print(restaurant.restaurant_name)
+print(restaurant.cuisine_type)
+print(restaurant.number_served)
+
+restaurant.number_served = 23
+print(restaurant.number_served)
+
+restaurant.set_number_served(12)
+print(restaurant.number_served)
+
+restaurant.increment_number_served(3)
+print(restaurant.number_served)
