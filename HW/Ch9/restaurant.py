@@ -10,9 +10,9 @@ class Restaurant:
     def open_restaurant(self):
         print(f'{self.restaurant_name} is open!')
 
-restaurant = Restaurant('Golden_dragon', 'Sichuan')
-print(restaurant.restaurant_name)
-print(restaurant.cuisine_type)
+# restaurant = Restaurant('Golden_dragon', 'Sichuan')
+# print(restaurant.restaurant_name)
+# print(restaurant.cuisine_type)
 
-restaurant.describe_restaurant()
-restaurant.open_restaurant()
+# restaurant.describe_restaurant()
+# restaurant.open_restaurant()

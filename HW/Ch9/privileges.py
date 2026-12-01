@@ -29,5 +29,5 @@ class Admin(User):
         self.privileges = Privileges()
         super().__init__(first_name, last_name, username, email)
 
-admin = Admin('Lynn', 'Oo', 'Lynxcat', 'Lynnoo34@gmail.com')
-admin.privileges.show_privileges()
+# admin = Admin('Lynn', 'Oo', 'Lynxcat', 'Lynnoo34@gmail.com')
+# admin.privileges.show_privileges()
